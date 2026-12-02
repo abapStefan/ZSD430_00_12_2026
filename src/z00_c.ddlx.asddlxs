@@ -1,0 +1,13 @@
+@Metadata.layer: #CORE
+annotate view Z00_C_EMPLOYEEQUERYP with
+  parameters
+    @EndUserText.label: 'Date of evalution'
+    p_date
+{
+  @EndUserText.label: 'EmplyeeRole (Übung 13 )'
+  EmployeeRole;
+  @EndUserText.label: 'Monthly Salary (Übung 13 )'
+  CurrencyCode;
+  @EndUserText.label: 'Monthly Salary (Übung 14 )'
+  MonthlySalaryConverted;
+}

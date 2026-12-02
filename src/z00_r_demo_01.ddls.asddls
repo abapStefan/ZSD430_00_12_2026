@@ -1,0 +1,37 @@
+@AbapCatalog: { viewEnhancementCategory: [#PROJECTION_LIST],
+                dataMaintenance: #RESTRICTED,
+                extensibility: {
+                dataSources: [ 'DEMO' ],
+                elementSuffix: 'ZEM' } }
+                
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Demo'
+@Metadata.ignorePropagatedAnnotations: true
+
+@ObjectModel.usageType: {
+          serviceQuality: #D,
+          sizeCategory: #M,
+          dataClass: #MASTER
+}
+          
+          
+define view entity Z00_R_DEMO_01 as select from z00employ as DEMO
+{
+    key employee_id as EmployeeId,
+    first_name as FirstName,
+    last_name as LastName,
+    @EndUserText.label: 'Geburtsdatum'
+    @EndUserText.quickInfo: 'Das ist das Geburtsdatum eines Mitarbeiters'
+    birth_date as BirthDate,
+    entry_date as EntryDate,
+    department_id as DepartmentId,
+    @Semantics.amount.currencyCode: 'CurrencyCode'
+    annual_salary as AnnualSalary,
+    @EndUserText.label: 'Währungsschlüssel'
+    currency_code as CurrencyCode,
+    created_by as CreatedBy,
+    created_at as CreatedAt,
+    local_last_changed_by as LocalLastChangedBy,
+    local_last_changed_at as LocalLastChangedAt,
+    last_changed_at as LastChangedAt
+}

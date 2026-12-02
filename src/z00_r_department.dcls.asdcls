@@ -1,0 +1,19 @@
+@EndUserText.label: 'Access Control'
+@MappingRole: true
+define role Z00_R_DEPARTMENT {
+    grant 
+        select
+            on
+                Z00_R_DEPARTMENT
+                    where
+                        ( Id )   = aspect pfcg_auth( /lrn/DPMNT ,/lrn/dpmnt , ACTVT = '03');
+                        
+//define role Z00_R_DEPARTMENT {
+//    grant 
+//        select
+//            on
+//                Z00_R_DEPARTMENT
+//                    where
+//                         ID = 'SALE';     // Mit Literalbedingung
+                        
+}

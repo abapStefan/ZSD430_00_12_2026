@@ -1,0 +1,12 @@
+@Metadata.layer: #CUSTOMER
+annotate entity Z00_C_EMPLOYEEQUERYP
+    with parameters
+        @EndUserText.label: 'Du bist mein Date zur Konvertierung'
+        p_date
+{
+   
+  
+   @EndUserText.label: 'Abteilungsassistent hier neue Meta'
+   AssitantName;
+    
+}
